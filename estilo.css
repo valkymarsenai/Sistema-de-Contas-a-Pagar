@@ -1,0 +1,318 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #342EB3;
+    color: #fff;
+}
+
+header img {
+    height: 120px;
+    width: 120px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.search input {
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.btn-buscar {
+    background-color: #1faa59;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.user {
+    font-weight: 600;
+}
+
+/* MAIN */
+main {
+    padding: 30px;
+    text-align: center;
+}
+
+.titulo {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.filtros {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 25px;
+}
+
+.btn-mes {
+    background-color: #4a78e0;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 18px;
+    cursor: pointer;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.card {
+    width: 190px;
+    background-color: #fff;
+    color: #000;
+    border-radius: 40px;
+    padding: 15px;
+    text-align: center;
+}
+
+.card h2 {
+    margin-top: 5px;
+}
+
+.card.azul {
+    box-shadow: 0 0 10px rgb(0, 89, 255);
+}
+
+.card.verde {
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.938);
+}
+
+.card.amarelo {
+    box-shadow: 0 0 10px rgb(255, 251, 0);
+}
+
+.card.vermelho {
+    box-shadow: 0 0 10px rgba(238, 12, 12, 0.884);
+}
+
+/* TABELA */
+.tabela {
+    background-color: #fff;
+    color: #000;
+    border-radius: 10px;
+    padding: 25px;
+    width: 90%;
+    margin: auto;
+}
+
+.tabela h2 {
+    text-align: left;
+}
+
+.subtitulo {
+    text-align: left;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.status {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.status.verde {
+    background-color: #04e060;
+}
+
+.status.amarelo {
+    background-color: #ffcc00;
+}
+
+.status.vermelho {
+    background-color: #f5251a;
+}
+
+footer {
+    text-align: center;
+    position: relative;
+    bottom: 0;
+}
+
+footer p {
+    font-weight: bold;
+    padding: 10px;
+}
+
+/*Rodapé*/
+footer {
+    text-align: center;
+    position: relative;
+    bottom: 0;
+}
+
+footer p {
+    font-weight: bold;
+    padding: 10px;
+
+}
+
+/* página de login  */
+#section-login {
+    margin-top: 100px;
+}
+
+#section-login h1 {
+    text-align: center;
+}
+
+#section-login input {
+    width: 100%;
+}
+
+/* Formulário de cadastro*/
+#section-cadastro {
+    padding: 5px;
+    text-align: center;
+}
+
+#form-cadastrar {
+    padding: 50px;
+    display: none;
+}
+
+/*botão de buscar*/
+.btn-outline-success {
+    --bs-btn-color: #ffffff;
+    --bs-btn-border-color: #0642a3;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #0d6efd;
+    --bs-btn-hover-border-color: #0d6efd;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #0d6efd;
+    --bs-btn-active-border-color: #0d6efd;
+}
+
+/*botão de Cadastro*/
+.btn-info {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #0d6efd;
+    --bs-btn-border-color: #0d6efd;;
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #4E8CEF;
+    --bs-btn-hover-border-color: #4E8CEF;
+    --bs-btn-focus-shadow-rgb: 11, 172, 204;
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: #4E8CEF;
+    --bs-btn-active-border-color:#4E8CEF;
+}
+
+.Graficos{
+    height: 700px;
+    right: 700px;
+}
+
+/*pagina de cadastro*/
+body {
+    background-color: #4E2EA5;
+    font-family: Arial, sans-serif;
+}
+
+/* Container do formulário */
+.form-container {
+    background-color: #4E8CEF;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Rótulos */
+label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Campos */
+.form-control {
+    margin-bottom: 10px;
+}
+
+/* Botões */
+.btn-container {
+    text-align: right;
+    margin-top: 15px;
+}
+
+.btn-cancel {
+    background-color: #f0f0f0;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-cancel:hover {
+    background-color: #dcdcdc;
+}
+
+.btn-save {
+    background-color: #4E8CEF;
+    color: white;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-save:hover {
+    background-color: #3c76d5;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+}
+/* Container do formulário */

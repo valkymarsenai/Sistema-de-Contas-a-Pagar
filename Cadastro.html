@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanTech</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+
+    <!-- Link para o arquivo CSS separado -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar" style="background-color: #4E8CEF;" data-bs-theme="light">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="principal.html"><img src="logo.png" alt=""></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Contas</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Pagos.html">Pagos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Pendente.html">Pendente</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Atraso.html">Em atraso</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="grafico.html">Graficos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="Cadastro.html">Cadastro</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Log out</a>
+                            </li>
+                        </ul>
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="O que você procura?"
+                                aria-label="Search" />
+                            <button class="btn btn-outline-success" type="submit">Buscar</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h2>Cadastro de Contas a Pagar</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="codigo" class="form-label">Código</label>
+                    <input type="text" class="form-control" id="codigo" placeholder="Digite o código">
+                </div>
+
+                <div class="mb-3">
+                    <label for="fornecedor" class="form-label">Fornecedor</label>
+                    <input type="text" class="form-control" id="fornecedor" placeholder="Digite o fornecedor">
+                </div>
+
+                <div class="mb-3">
+                    <label for="vencimento" class="form-label">Vencimento</label>
+                    <input type="date" class="form-control" id="vencimento">
+                </div>
+
+                <div class="mb-3">
+                    <label for="valor" class="form-label">Valor</label>
+                    <input type="number" class="form-control" id="valor" placeholder="R$ 0,00">
+                </div>
+
+                <div class="mb-3">
+                    <label for="descricao" class="form-label">Descrição</label>
+                    <textarea class="form-control" id="descricao" rows="3"
+                        placeholder="Digite uma descrição..."></textarea>
+                </div>
+
+                <div class="mb-3">
+                    <label for="status" class="form-label">Status</label>
+                    <select class="form-control" id="status">
+                        <option>Aberto</option>
+                        <option>Pago</option>
+                        <option>Pendente</option>
+                        <option>Em atraso</option>
+                    </select>
+                </div>
+
+                <div class="btn-container">
+                    <button type="button" class="btn-cancel">Cancelar</button>
+                    <button type="submit" class="btn-save">Salvar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Valkymar</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
